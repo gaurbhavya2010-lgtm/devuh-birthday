@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Devika ❤️ Bhavya</title>
+<style>
+body { margin:0; font-family:'Segoe UI',sans-serif; background:black; color:white; text-align:center; overflow-x:hidden; }
+.stars{position:fixed;width:100%;height:100%;background:url('https://www.transparenttextures.com/patterns/stardust.png');animation:moveStars 80s linear infinite;z-index:0}
+@keyframes moveStars{from{background-position:0 0}to{background-position:2000px 2000px}}
+.container{position:relative;z-index:2;padding:40px 15px}
+.section{margin:120px 0;opacity:0;transform:translateY(60px);transition:1.2s}
+.show{opacity:1;transform:translateY(0)}
+h1{font-size:2.8em;animation:glow 2s infinite alternate}
+@keyframes glow{from{text-shadow:0 0 10px pink}to{text-shadow:0 0 30px red}}
+p{max-width:750px;margin:20px auto;font-size:1.3em;line-height:1.8}
+.gallery img{width:240px;border-radius:20px;margin:10px;box-shadow:0 0 25px pink}
+.teddy{font-size:70px}
+button{padding:18px 28px;border-radius:30px;border:none;background:white;color:red;cursor:pointer;margin-top:20px;font-size:16px}
+#final{position:fixed;top:0;left:0;width:100%;height:100%;background:black;display:none;justify-content:center;align-items:center;flex-direction:column;z-index:5}
+.heart{position:fixed;bottom:-10px;font-size:20px;animation:floatUp 6s linear infinite}
+@keyframes floatUp{0%{transform:translateY(0);opacity:1}100%{transform:translateY(-100vh);opacity:0}}
+</style>
+</head>
+<body>
+<div class="stars"></div>
+<audio autoplay loop><source src="song.mp3" type="audio/mpeg"></audio>
+<div class="container">
+
+<div class="section show">
+<h1>Happy Birthday Devika 🎂❤️</h1>
+<p>Today is not just your birthday… it's the day the most beautiful person in my life was born.</p>
+<div class="teddy">🧸❤️🧸</div>
+</div>
+
+<div class="section"><p>6 months… sounds small right? But with you… every single day felt like a lifetime of happiness.</p></div>
+<div class="section"><p>We stayed miles apart… but still somehow… you became the closest person to my heart.</p><div class="teddy">🧸✨🧸</div></div>
+<div class="section"><p>I still remember the first time we met… the nervousness… the excitement… everything felt so unreal.</p></div>
+<div class="section"><p>And then… we met again… and that moment… I wish I could pause time there forever.</p></div>
+
+<div class="section"><div class="gallery"><img src="photo1.png"><img src="photo2.png"></div></div>
+
+<div class="section"><p>And that kiss… ❤️ I don’t think I’ll ever be able to forget that feeling… it was perfect… just like you.</p></div>
+<div class="section"><p>Even now… when I close my eyes… I can still feel that moment… like it just happened.</p></div>
+<div class="section"><p>Distance tries to test us… but what we have is stronger than any distance.</p><div class="teddy">🧸💫🧸</div></div>
+<div class="section"><p>You are not just my girlfriend… you are my peace… my happiness… my home.</p></div>
+<div class="section"><p>Whenever I feel low… just thinking about you makes everything better.</p></div>
+<div class="section"><p>I don’t know how… but you became my everything… without even trying.</p></div>
+<div class="section"><p>And today… on your birthday… I just want to say… thank you for existing.</p><div class="teddy">🧸🎂🧸</div></div>
+
+<div class="section"><p>Thank you for loving me… for understanding me… for being mine.</p></div>
+<div class="section"><p>I promise… no matter what happens… I’ll always stand by you.</p></div>
+<div class="section"><p>I’ll always choose you… again and again… every single day.</p></div>
+<div class="section"><p>Because loving you… is the best thing that ever happened to me.</p></div>
+
+<div class="section"><p>So today… I just have one question…</p></div>
+<div class="section"><button onclick="showFinal()">Ready? ❤️</button></div>
+
+</div>
+
+<!-- EXTRA FINAL BUILDUP SLIDES -->
+<div class="container">
+
+<div class="section">
+<p>Before you answer… there’s something more I need to say… ❤️</p>
+</div>
+
+<div class="section">
+<p>No matter where life takes us… no matter how hard things get…
+I want you to know one thing… I’m never leaving you.</p>
+<div class="teddy">🧸💞🧸</div>
+</div>
+
+<div class="section">
+<p>You are not just a part of my life anymore…
+you ARE my life.</p>
+</div>
+
+<div class="section">
+<p>So today… on your birthday…
+I’m not just celebrating you…
+I’m celebrating US ❤️</p>
+<div class="teddy">🧸🎉🧸</div>
+</div>
+
+<div class="section">
+<button onclick="showFinal()">Now… Answer Me ❤️</button>
+</div>
+
+</div>
+
+<div id="final">
+<h2>Will you stay with me forever? ❤️</h2>
+<button onclick="love()">YES 💖</button>
+</div>
+
+<script>
+const sections=document.querySelectorAll('.section');
+window.addEventListener('scroll',()=>{sections.forEach(sec=>{const top=sec.getBoundingClientRect().top;if(top<window.innerHeight-100){sec.classList.add('show')}})});
+function showFinal(){document.getElementById('final').style.display='flex'}
+function love(){document.getElementById('final').innerHTML="<h2>I Love You Devika ❤️ Forever Yours, Bhavya 💖</h2>"}
+setInterval(()=>{const heart=document.createElement('div');heart.className='heart';heart.innerHTML='❤️';heart.style.left=Math.random()*100+'vw';document.body.appendChild(heart);setTimeout(()=>heart.remove(),6000)},300);
+</script>
+
+</body>
+</html>
